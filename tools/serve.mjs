@@ -70,6 +70,9 @@ const server = createServer(async (request, response) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`《本台今晚不播世界末日》V0.2 正在 http://${HOST}:${PORT}/ 运行`);
-  console.log(`开发测试模式：http://${HOST}:${PORT}/?test=1`);
+  console.log(`《本台今晚不播世界末日》本地服务：http://${HOST}:${PORT}/`);
+  console.log(`V0.2：http://${HOST}:${PORT}/`);
+  console.log(`V0.2 测试：http://${HOST}:${PORT}/?test=1`);
+  console.log(`V0.3：http://${HOST}:${PORT}/v03.html`);
+  console.log(`V0.3 测试：http://${HOST}:${PORT}/v03.html?test=1`);
 });

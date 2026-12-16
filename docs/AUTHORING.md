@@ -2,6 +2,10 @@
 
 本项目的目标是让后续增加事件和分支时不必改游戏引擎。先读这份结构和约定，再改数据。
 
+> 说明：本文件主要描述 **V0.2** 的 `news → events → options → outcomes` 结构。
+> V0.3《盖个章》使用独立的连续阅读流程图（`scene / roll / choice / end`）与条件表，结构与扩展方式见
+> [V0.3-REPORT.md](V0.3-REPORT.md)；V0.3 的源文在 [V0.3-source.md](V0.3-source.md)。
+
 ## 1. 唯一数据源
 
 当前 V0.2 的实际数据来自：

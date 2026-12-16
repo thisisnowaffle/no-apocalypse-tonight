@@ -1,15 +1,18 @@
 {
   "name": "no-apocalypse-tonight",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "description": "《本台今晚不播世界末日》V0.2 安科演出测试版——静态网页游戏与测试。",
+  "description": "《本台今晚不播世界末日》V0.2 与 V0.3 测试篇——纯静态网页游戏与测试。",
   "scripts": {
     "start": "node tools/serve.mjs",
     "story:build": "node tools/import-v02.mjs",
     "story:check": "node tools/import-v02.mjs --check",
+    "v03:story:build": "node tools/import-v03.mjs",
+    "v03:story:check": "node tools/import-v03.mjs --check",
     "test": "node --test tests/*.test.mjs",
-    "test:browser": "node tests/browser-smoke.mjs"
+    "test:browser": "node tests/browser-smoke.mjs",
+    "v03:test:browser": "node tests/v03-browser-smoke.mjs"
   },
   "engines": {
     "node": ">=20"

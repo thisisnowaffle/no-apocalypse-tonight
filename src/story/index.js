@@ -1,4 +1,5 @@
 import v02 from './v0.2.data.js';
+import v03 from './v0.3.data.js';
 
 /**
  * 剧本注册表。后续增加新集时，在这里登记即可；
@@ -6,6 +7,7 @@ import v02 from './v0.2.data.js';
  */
 export const stories = Object.freeze({
   'v0.2': v02,
+  'v0.3': v03,
 });
 
 export function getStory(id = 'v0.2') {
